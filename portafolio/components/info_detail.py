@@ -62,8 +62,7 @@ def info_detail(info: Info) -> rx.Component:
                 width=IMAGE_HEIGHT,
                 flex_shrink="0",
                 border_radius=EmSize.DEFAULT.value,
-                object_fit="cover",
-                object_position="left center"
+                object_fit="contain"
             )
         ),
         rx.vstack(
