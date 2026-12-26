@@ -48,7 +48,18 @@
             "date": "2023 - Actualidad"
         }
     ],
-    "projects": [],
+    "projects": [
+        {
+            "icon": "globe",
+            "title": "Constructora Fortaleza",
+            "subtitle": "Sitio web corporativo",
+            "description": "Página web para Constructora Fortaleza S.A.C., empresa peruana de construcción y desarrollo inmobiliario en Lima.",
+            "technologies": [],
+            "image": "",
+            "url": "https://www.constructorafortaleza.com/",
+            "github": ""
+        }
+    ],
     "training": [
         {
             "icon": "backpack",
