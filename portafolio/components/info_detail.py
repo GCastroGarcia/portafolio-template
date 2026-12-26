@@ -59,9 +59,11 @@ def info_detail(info: Info) -> rx.Component:
             rx.image(
                 src=info.image,
                 height=IMAGE_HEIGHT,
-                width="auto",
+                width=IMAGE_HEIGHT,
+                flex_shrink="0",
                 border_radius=EmSize.DEFAULT.value,
-                object_fit="cover"
+                object_fit="cover",
+                object_position="left center"
             )
         ),
         rx.vstack(
